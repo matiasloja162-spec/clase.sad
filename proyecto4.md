@@ -9,4 +9,5 @@
 <img width="602" height="414" alt="Captura de pantalla 2026-12-17 123329" src="https://github.com/user-attachments/assets/95c8827d-1865-4b98-b0e7-d551f6f8c723" />
 <img width="600" height="806" alt="image" src="https://github.com/user-attachments/assets/b82f2202-bf73-4df0-a160-f45991ee6592" />
 <img width="598" height="630" alt="image" src="https://github.com/user-attachments/assets/e556077b-9371-449a-abfc-658a58cc7272" />
+<img width="694" height="1020" alt="Captura de pantalla 2026-12-17 135921" src="https://github.com/user-attachments/assets/275dbba5-6661-4fc8-aa55-816c4208cf50" />
 
